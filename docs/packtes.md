@@ -60,7 +60,7 @@ Packet size is 13/21 bytes (gen 1) and 11/18 bytes (gen 2 & 3) depending on fing
 
 ## Audio
 
-- Report ID (1): 0xFC (gen 1) or 0xFC (gen 2 & 3)
+- Report ID (1): 0xFC (gen 1) or 0xFA (gen 2 & 3)
 - Keys (0/2): gen 1 only (see [Keys](#keys))
 - Opus frame (99): 16kHz, 2BpS, 1Ch
 
